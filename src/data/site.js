@@ -98,7 +98,7 @@ export const beerWineSpirits = [
   'The cold wall',
   'Wine night, sorted',
   'Party mixers',
-  'Allocated bourbons',
+  'Game day runs',
   'Allocated bottles',
   'Local favorites',
   'Quick stop snacks',
