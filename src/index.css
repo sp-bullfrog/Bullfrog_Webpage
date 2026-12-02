@@ -6,8 +6,8 @@
   /* Palette pulled from the Bullfrog logo: frog green, sage belly, charcoal-brown type, white field */
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface-soft: #eef3ee;
-  --surface-strong: #f7f9f6;
+  --surface-soft: #f4f1e8;
+  --surface-strong: #faf8f2;
   --ink: #34302a;
   --muted: #6d7268;
   --line: #dde3dc;
@@ -418,7 +418,7 @@ textarea {
   justify-content: center;
   min-height: 3rem;
   padding: 0.9rem 1.35rem;
-  border-radius: 0.45rem;
+  border-radius: 999px;
   border: 1px solid transparent;
   font-weight: 700;
   font-size: 0.82rem;
@@ -598,6 +598,7 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .promo-band {
@@ -697,10 +698,10 @@ textarea {
 .premium-card {
   height: 100%;
   padding: 1rem;
-  border-radius: 0.45rem;
+  border-radius: 18px;
   background: var(--surface);
   border: 1px solid var(--line);
-  box-shadow: var(--shadow);
+  box-shadow: 0 10px 30px rgba(20, 30, 20, 0.08);
 }
 
 .premium-card-image {
@@ -786,7 +787,12 @@ textarea {
   gap: 0.85rem;
 }
 
-.feature-panel-card,
+.feature-panel-card {
+  padding: 1rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(20, 30, 20, 0.08);
+}
+
 .update-highlight-card {
   padding: 1rem;
   border-radius: 0.45rem;
@@ -815,7 +821,10 @@ textarea {
   font-weight: 700;
 }
 
-.content-block,
+.content-block {
+  padding: 3rem 0;
+}
+
 .page-banner {
   padding: 1.4rem 0;
 }
@@ -831,7 +840,7 @@ textarea {
 
 .section-heading h2 {
   margin-top: 0.55rem;
-  font-size: clamp(1.3rem, 2.2vw, 1.95rem);
+  font-size: 2.1rem;
   max-width: 24ch;
   font-weight: 800;
 }
@@ -876,8 +885,9 @@ textarea {
   grid-template-columns: 1.1fr 0.9fr;
   gap: 0.75rem;
   align-items: stretch;
-  border-radius: 0.45rem;
+  border-radius: 18px;
   overflow: hidden;
+  box-shadow: 0 10px 30px rgba(20, 30, 20, 0.08);
 }
 
 .compact-story-grid .story-card {
@@ -1169,6 +1179,7 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .update-highlight-grid {
@@ -1204,6 +1215,7 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .tasting-card-copy {
@@ -1300,6 +1312,7 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .cocktail-card-copy h3 {
@@ -1337,6 +1350,7 @@ textarea {
   min-height: 420px;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .recipe-info-card {
@@ -1663,7 +1677,7 @@ textarea {
 
 .header-row .brand-mark img {
   width: 150px;
-  height: 52px;
+  height: 64px;
 }
 
 .header-row .nav-panel {
@@ -1690,12 +1704,13 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .hero-banner-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(16, 32, 20, 0.9) 0%, rgba(16, 32, 20, 0.62) 48%, rgba(16, 32, 20, 0.2) 100%);
+  background: linear-gradient(90deg, rgba(16, 32, 20, 0.55) 0%, rgba(16, 32, 20, 0.32) 48%, rgba(16, 32, 20, 0.08) 100%);
 }
 
 .hero-banner-content {
@@ -1706,6 +1721,45 @@ textarea {
 
 .hero-banner-eyebrow {
   color: #8fd3a8;
+}
+
+.hero-logo {
+  width: 170px;
+  max-width: 55vw;
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;
+  background: #fff;
+  border-radius: 14px;
+  padding: 10px 14px;
+}
+
+.north-foco-block {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.north-foco-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.north-foco-fact p {
+  margin: 0.25rem 0 0;
+}
+
+.north-foco-block .story-list {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 720px) {
+  .north-foco-facts {
+    grid-template-columns: 1fr;
+  }
 }
 
 .hero-banner-content h1 {
