@@ -7,6 +7,20 @@ function navigateTo(path) {
 
 function NavLink({ item, currentRoute, onClick }) {
   const active = item.path === currentRoute;
+    if (item.external) {
+          return (
+                  <a
+                            className="nav-link nav-link-delivery"
+                            href={item.path}
+                            target="_blank"
+                            rel="noreferre"
+                            onClick={onClick}
+                            style={{ fontWeight: 700, color: 'var(--berry)' }}
+                          >
+                    {item.label}
+                  </a>
+                );
+    }
 
   return (
     <a
@@ -39,6 +53,7 @@ export default function SiteHeader({ currentRoute, theme, onThemeToggle }) {
       .map((item) => ({ label: item.label, path: `/category/${item.slug}` }));
 
     const pageResults = navigation
+          .filter((item) => !item.external)
       .filter((item) => item.label.toLowerCase().includes(value))
       .map((item) => ({ label: item.label, path: item.path }));
 
