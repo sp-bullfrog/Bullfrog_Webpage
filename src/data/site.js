@@ -5,14 +5,14 @@ const sitePhoto = (key, fallback) => sitePhotos[key] || fallback;
 
 export const businessInfo = {
   name: 'Bullfrog Wine & Spirits',
-  tagline: 'The no-nonsense bottle shop on North College — cold beer, deep spirits, quick stops.',
+  tagline: 'The family-run bottle shop on North College — cold beer, deep bourbon, and a warm welcome.',
   address: '1820 N College Ave #100, Fort Collins, CO 80524',
   phone: '(970) 221-9100',
   inquiryEmail: 'support@bullfrogliquor.com',
   hoursSummary: 'Mon-Sat 8:30AM-11PM, Sun 8:30AM-10PM',
   locationNote: 'Right on North College Ave, minutes from Old Town and easy to reach from Highway 287.',
   visitBlurb:
-    'A cold wall that stays cold, wine that is easy to pick, and a spirits shelf that runs from weeknight staples to allocated bottles you will not find across town.',
+    'A family-run bottle shop in North Fort Collins. Bourbon and allocated whiskey, tequila, wine, and Colorado craft beer, plus mixers, party packs, and gifts. Come in, browse without pressure, ask us anything, and leave with the right bottle.',
   visitHighlights: [
     'Right on North College Ave — quick to reach from Old Town or Highway 287',
     'In-and-out in minutes: cold beer, mixers, wine, and spirits under one roof',
@@ -47,9 +47,9 @@ export const quickStats = [
 
 export const campusHighlights = [
   {
-    tag: 'Game day run',
-    title: 'Hit the cold wall',
-    body: 'Grab-and-go beer and seltzers for when the group chat suddenly becomes a plan.',
+    tag: 'Allocated bourbon',
+    title: 'Allocated bourbon, when we have it',
+    body: 'Ask in store about this week\'s allocated bottles. When they\'re gone, they\'re gone.',
   },
   {
     tag: 'Dinner bottle',
@@ -57,9 +57,9 @@ export const campusHighlights = [
     body: 'Tell us the food and the budget — walk out with a bottle that works.',
   },
   {
-    tag: 'Weekend pickup',
-    title: 'Spirits + mixers, one stop',
-    body: 'Tequila, vodka, whiskey, and everything that goes with them. No bouncing around town.',
+    tag: 'One stop',
+    title: 'One stop, done',
+    body: 'Tequila, vodka, whiskey, mixers, cold beer, and snacks under one roof. No bouncing around town.',
   },
 ];
 
@@ -98,7 +98,7 @@ export const beerWineSpirits = [
   'The cold wall',
   'Wine night, sorted',
   'Party mixers',
-  'Game day runs',
+  'Allocated bourbons',
   'Allocated bottles',
   'Local favorites',
   'Quick stop snacks',
