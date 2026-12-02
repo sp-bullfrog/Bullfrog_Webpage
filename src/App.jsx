@@ -196,6 +196,7 @@ function HomePage() {
         />
         <div className="hero-banner-overlay" />
         <div className="shell hero-banner-content">
+          <img className="hero-logo" src={businessInfo.logo} alt="Bullfrog Wine & Spirits logo" />
           <p className="eyebrow hero-banner-eyebrow">North College Ave, Fort Collins | Family-run | 21+</p>
           <h1>Welcome in — this is your North Fort Collins bottle shop.</h1>
           <p className="hero-lead">
@@ -261,8 +262,8 @@ function HomePage() {
       <section className="shell content-block">
         <div className="premium-shelf-block">
           <SectionHeading
-            eyebrow="Premium shelf"
-            title="Bottles worth slowing down for — bourbon first."
+            eyebrow="Staff picks"
+            title="What we're pouring this week."
             body="Standout bourbon, whiskey, tequila, and limited releases, picked for gifting, collecting, and special occasions. Ask the staff what's just landed."
           />
 
@@ -280,6 +281,35 @@ function HomePage() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="shell content-block">
+        <div className="north-foco-block">
+          <SectionHeading
+            eyebrow="North Fort Collins"
+            title="North Fort Collins, through and through."
+            body={businessInfo.visitBlurb}
+          />
+          <div className="north-foco-facts">
+            <div className="north-foco-fact">
+              <p className="eyebrow">Address</p>
+              <p>{businessInfo.address}</p>
+            </div>
+            <div className="north-foco-fact">
+              <p className="eyebrow">Hours</p>
+              <p>{businessInfo.hoursSummary}</p>
+            </div>
+            <div className="north-foco-fact">
+              <p className="eyebrow">Location</p>
+              <p>{businessInfo.locationNote}</p>
+            </div>
+          </div>
+          <ul className="story-list">
+            {businessInfo.visitHighlights.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
