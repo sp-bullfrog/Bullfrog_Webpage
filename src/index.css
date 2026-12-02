@@ -598,7 +598,6 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: brightness(1.12) saturate(1.05);
 }
 
 .promo-band {
@@ -1179,7 +1178,6 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: brightness(1.12) saturate(1.05);
 }
 
 .update-highlight-grid {
@@ -1215,7 +1213,6 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: brightness(1.12) saturate(1.05);
 }
 
 .tasting-card-copy {
@@ -1312,7 +1309,6 @@ textarea {
   height: 100%;
   object-fit: cover;
   display: block;
-  filter: brightness(1.12) saturate(1.05);
 }
 
 .cocktail-card-copy h3 {
@@ -1350,7 +1346,6 @@ textarea {
   min-height: 420px;
   object-fit: cover;
   display: block;
-  filter: brightness(1.12) saturate(1.05);
 }
 
 .recipe-info-card {
