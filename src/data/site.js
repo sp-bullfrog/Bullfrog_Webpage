@@ -22,6 +22,7 @@ export const businessInfo = {
   instagramLink: 'https://www.instagram.com/BULLFROGWINEANDSPIRITS/',
   mapLink:
     'https://www.google.com/maps/search/?api=1&query=1820+N+College+Ave+%23100+Fort+Collins+CO+80524',
+  deliveryLink: 'https://www.doordash.com/convenience/store/bullfrog-liquor-inc-fort-collins-51950599/',
 };
 
 export const ageGateContent = {
@@ -32,6 +33,7 @@ export const ageGateContent = {
 };
 
 export const navigation = [
+  { label: 'Delivery', path: 'https://www.doordash.com/convenience/store/bullfrog-liquor-inc-fort-collins-51950599/', external: true },
   { label: 'Home', path: '/' },
   { label: 'Selection', path: '/selection' },
   { label: 'Updates', path: '/updates' },
