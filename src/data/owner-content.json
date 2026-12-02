@@ -8,40 +8,52 @@
   ],
   "premiumShelf": [
     {
-      "name": "Michter's 10 Year",
-      "category": "Aged bourbon",
-      "image": "/promo-media/michters-10-year.jpeg",
-      "note": "A single barrel Kentucky straight bourbon aged ten years to perfection. Rare finds don't wait."
+      "name": "Custom gift basket",
+      "category": "Custom gift set",
+      "image": "/promo-media/01-gift-basket-25th-edited.jpg",
+      "note": "Custom gift sets, made and delivered exactly how you want them — so the people you love feel your love."
     },
     {
-      "name": "Weller lineup",
+      "name": "Templeton Rye 15 Year",
+      "category": "Allocated rye",
+      "image": "/promo-media/02-templeton-rye-15-weller-12-edited.jpg",
+      "note": "Aged 15 years, a limited release from the Hidden Stash Collection."
+    },
+    {
+      "name": "El Reformador Tequila",
+      "category": "Tequila",
+      "image": "/promo-media/03-el-reformador-tequila-edited.jpg",
+      "note": "100% de agave Reposado and Añejo — smooth, warm, and made for sharing."
+    },
+    {
+      "name": "Weller Antique 107",
       "category": "Allocated bourbon",
-      "image": "/promo-media/weller-lineup.jpeg",
-      "note": "Rare, exclusive, and unapologetic. The wheated bourbon lineup shoppers watch for all year."
+      "image": "/promo-media/04-weller-antique-107-edited.jpg",
+      "note": "The original wheated bourbon, 107 proof. Limited supply — ask in store."
     },
     {
-      "name": "Willett Family Estate",
-      "category": "Cask strength bourbon",
-      "image": "/promo-media/willett-family-estate.jpeg",
-      "note": "A 128.6 proof Kentucky bourbon in limited allocation. Get it while you can."
+      "name": "Contraluz Reposado Cristalino",
+      "category": "Tequila",
+      "image": "/promo-media/05-contraluz-reposado-cristalino-poster-edited.jpg",
+      "note": "Reposado Cristalino — clarity meets character. 100% blue Weber agave."
     },
     {
-      "name": "Eagle Rare 12 Year",
-      "category": "Rare bourbon",
-      "image": "/promo-media/eagle-rare-12.jpeg",
-      "note": "Exclusive, rare, and unforgettable, with toffee and toasted oak over a long, elegant finish."
+      "name": "Doc Holliday 10 Year Bourbon",
+      "category": "Bourbon gift set",
+      "image": "/promo-media/07-doc-holliday-10-year-bourbon-edited.jpg",
+      "note": "Limited edition 10-year bourbon gift set. Accepting pre-orders — ask in store."
     },
     {
-      "name": "Patron El Alto",
-      "category": "Premium tequila",
-      "image": "/promo-media/patron-el-alto.jpeg",
-      "note": "Discover artistry with a world of rare agave from the store's curated premium selection."
+      "name": "Eagle Rare 10 Year",
+      "category": "Bourbon",
+      "image": "/promo-media/09-eagle-rare-10-year-edited.jpg",
+      "note": "Aged 10 years, Kentucky straight bourbon whiskey. A Bullfrog favourite."
     },
     {
-      "name": "WhistlePig PiggyBank Rye",
-      "category": "Limited rye",
-      "image": "/promo-media/whistlepig-piggybank-rye.jpeg",
-      "note": "A collectible, bold, and iconic premium rye in a one-of-a-kind pig decanter."
+      "name": "Wild Common Tequila Añejo",
+      "category": "Tequila",
+      "image": "/promo-media/13-wild-common-anejo-poster-edited.jpg",
+      "note": "100% blue Weber agave, aged 1 year in ex-bourbon barrels. Cooked agave, golden raisins, warm spice."
     }
   ],
   "updateMoments": [
