@@ -196,12 +196,10 @@ function HomePage() {
         />
         <div className="hero-banner-overlay" />
         <div className="shell hero-banner-content">
-          <p className="eyebrow hero-banner-eyebrow">N College Ave, Fort Collins | 21+</p>
-          <h1>Cold beer. Rare bourbon. Zero runaround.</h1>
+          <p className="eyebrow hero-banner-eyebrow">North College Ave, Fort Collins | Family-run | 21+</p>
+          <h1>Welcome in — this is your North Fort Collins bottle shop.</h1>
           <p className="hero-lead">
-            Bullfrog keeps it simple: a cold wall that stays stocked, a spirits shelf that goes
-            deeper than you expect, and staff who point you to the right bottle instead of the
-            expensive one.
+            Bullfrog Wine & Spirits is the locally owned bottle shop at 1820 N College Ave — a cold beer wall, a deep bourbon shelf with allocated bottles, and staff who know your name and your usual. Frog around and find out — in a good way.
           </p>
           <div className="hero-actions">
             <a className="button button-solid" href="#/selection">
@@ -264,8 +262,8 @@ function HomePage() {
         <div className="premium-shelf-block">
           <SectionHeading
             eyebrow="Premium shelf"
-            title="Premium bottles worth slowing down for."
-            body="Browse standout tequila, bourbon, whiskey, and limited releases selected for gifting, collecting, and special occasions. Scroll the shelf."
+            title="Bottles worth slowing down for — bourbon first."
+            body="Standout bourbon, whiskey, tequila, and limited releases, picked for gifting, collecting, and special occasions. Ask the staff what's just landed."
           />
 
           <div className="premium-scroll">
@@ -289,11 +287,9 @@ function HomePage() {
         <div className="retail-feature-grid">
           <div className="retail-feature-main">
             <p className="eyebrow">Store spotlight</p>
-            <h2>In, out, and on with your night in five minutes flat.</h2>
+            <h2>A proper North Fort Collins bottle shop.</h2>
             <p>
-              No maze, no guesswork. Cold beer up front, mixers next to the spirits that need them,
-              and clear signs over every aisle. Grab what you came for or take a lap and see what
-              is new on the shelf.
+              No maze, no guesswork, no hard sell. Cold beer up front, mixers next to the spirits that need them, and clear signs over every aisle. Grab what you came for, or take a lap and see what's new — and if you're hunting a specific bourbon, just ask. If we've got it, we'll tell you. If we don't, we'll tell you that too.
             </p>
             <div className="quick-link-row">
               <a className="quick-link-card" href="#/selection">Browse categories</a>
