@@ -291,7 +291,7 @@ function HomePage() {
             title="North Fort Collins, through and through."
             body={businessInfo.visitBlurb}
           />
-          <div className="north-foco-facts">
+          <figure className="north-foco-photo" style={{ margin: '24px 0 0' }}>           <img src="/store-media/storefront-clean-pavement.webp" alt="Bullfrog Wine & Spirits storefront, 1820 N College Ave, Fort Collins" loading="lazy" style={{ display: 'block', width: '100%', height: 'auto', borderRadius: '18px' }} />           <figcaption style={{ marginTop: '10px', color: 'var(--muted)', fontSize: '14px' }}>{businessInfo.address}</figcaption>         </figure>         <div className="north-foco-facts">
             <div className="north-foco-fact">
               <p className="eyebrow">Address</p>
               <p>{businessInfo.address}</p>
