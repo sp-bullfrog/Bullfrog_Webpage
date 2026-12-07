@@ -108,14 +108,14 @@ export const beerWineSpirits = [
 ];
 
 export const spiritCategoryTabs = [
-  { slug: 'whiskey', label: 'Whiskey' },
-  { slug: 'tequila', label: 'Tequila' },
-  { slug: 'vodka', label: 'Vodka' },
-  { slug: 'gin', label: 'Gin' },
-  { slug: 'rum', label: 'Rum' },
-  { slug: 'brandy-cognac', label: 'Brandy & Cognac' },
-  { slug: 'liqueurs', label: 'Liqueurs' },
-  { slug: 'ready-to-drink', label: 'Ready-to-Drink' },
+  { slug: 'whiskey', label: 'Whiskey', eyebrow: 'Bourbon · Rye · Scotch · Irish', blurb: 'Bourbon, rye, Scotch and Irish — everyday pours to the allocated shelf.' },
+  { slug: 'tequila', label: 'Tequila', eyebrow: 'Blanco to añejo', blurb: 'Blanco to añejo, and everything you need for a proper margarita.' },
+  { slug: 'vodka', label: 'Vodka', eyebrow: 'Clean & cocktail-ready', blurb: 'Clean, smooth and cocktail-ready — or chilled on its own.' },
+  { slug: 'gin', label: 'Gin', eyebrow: 'London Dry to modern botanical', blurb: 'London Dry to modern botanical — the cocktail shelf's best friend.' },
+{ slug: 'rum', label: 'Rum', eyebrow: 'Light & aged', blurb: 'Light and aged, from the Caribbean to your glass.' },
+{ slug: 'brandy-cognac', label: 'Brandy & Cognac', eyebrow: 'Cognac & brandy', blurb: 'Cognac and brandy, for slow sipping.' },
+{ slug: 'liqueurs', label: 'Liqueurs', eyebrow: 'The finishing bottles', blurb: 'The small bottles that finish the drink.' },
+{ slug: 'ready-to-drink', label: 'Ready-to-Drink', eyebrow: 'Chilled, canned & ready', blurb: 'Chilled, canned and ready — grab and go.' },
 ];
 
 export const spiritHistoryCards = [
@@ -123,50 +123,57 @@ export const spiritHistoryCards = [
     kicker: 'Whiskey',
     title: 'From medicinal roots to modern sipping culture',
     history:
-      'Whiskey traces back to medieval distilling traditions in Ireland and Scotland, where grain spirits were first made by monks and later refined into regional styles. Over time bourbon, rye, Scotch, and Irish whiskey each developed their own identity through local grains, barrel aging, and production rules.',
+            'Whiskey traces back to medieval distilling in Ireland and Scotland, where monks first made grain spirits. Over time bourbon, rye, Scotch and Irish whiskey each found their own identity — bourbon sweet, Scotch smoky, rye spicy, Irish smooth.',
     learn: 'Many shoppers notice how whiskey grew from a practical grain spirit into one of the most style-driven categories on the shelf.',
   },
   {
     kicker: 'Tequila',
     title: 'Built from blue agave and deeply tied to Mexico',
     history:
-      'Tequila grew from distilled agave spirits produced in western Mexico, especially around Jalisco. It became globally recognized when tequila production was regulated around blue agave, creating distinct styles like blanco, reposado, and anejo based on aging and barrel time.',
-    learn: 'A quick read here helps explain why agave origin, cooking methods, and aging matter so much to flavor.',
+            'Tequila grew from distilled agave spirits in western Mexico, especially Jalisco. Blue agave, cooking methods and aging shape the flavor — blanco bright and clean, reposado rested, añejo rich and oaked.',
+              learn: 'A quick read here helps explain why agave origin, cooking methods, and aging matter so much to flavor.',
   },
   {
     kicker: 'Vodka',
     title: 'A spirit shaped by clarity, texture, and versatility',
     history:
-      'Vodka became prominent in Eastern and Northern Europe, especially Russia and Poland, where distillers refined neutral spirits from grains and potatoes. Its rise came from purity, smooth texture, and its ability to work in cocktails without dominating other ingredients.',
+            'Vodka became prominent in Eastern and Northern Europe, refined from grains or potatoes into a clean, neutral spirit. Its appeal is purity and versatility — smooth on its own, invisible in a cocktail.',
     learn: 'It is a useful category to compare because subtle production differences can still change mouthfeel and finish.',
   },
   {
     kicker: 'Gin',
     title: 'A juniper spirit with a long botanical story',
     history:
-      'Gin evolved from juniper-based medicinal spirits in Europe, then took off in the Netherlands and later England. London Dry helped define the category, but modern gin now stretches into citrus, floral, herbal, and contemporary botanical styles.',
+            'Gin evolved from juniper-based medicinal spirits in Europe, taking off in the Netherlands and later England. London Dry defined the category; modern gin stretches into citrus, floral and herbal styles.',
     learn: 'Gin is a great category to study because it shows how aroma and recipe design shape identity as much as aging does in whiskey.',
   },
   {
     kicker: 'Rum',
     title: 'Sugarcane history that spans trade, travel, and cocktails',
     history:
-      'Rum developed in the Caribbean from sugarcane byproducts like molasses, becoming one of the most important spirits in Atlantic trade history. Different islands and traditions led to light, dark, spiced, agricole, and aged expressions that still define the category today.',
+            'Rum comes from sugarcane fields and island traditions across the Caribbean. Light rum is clean and mixable; aged rum picks up oak, caramel and spice from the barrel.',
     learn: 'Rum helps new drinkers understand how geography and raw material can create completely different styles under one category name.',
   },
   {
     kicker: 'Brandy & Cognac',
     title: 'Fruit distillation with old-world structure',
     history:
-      'Brandy is distilled from wine or fermented fruit, and its European history runs back centuries as merchants and distillers looked for ways to preserve and transport wine. Cognac became the most famous subcategory by tying distillation, grape selection, and aging standards to a specific French region.',
+            'Brandy is distilled wine, aged in oak until it turns patient and smooth. Cognac comes from a protected region of France — the quiet, luxurious end of the shelf.',
     learn: 'This category is a useful bridge for anyone curious about the relationship between wine, oak aging, and spirit texture.',
   },
   {
     kicker: 'Liqueurs',
     title: 'Sweetened spirits built around flavor and tradition',
     history:
-      'Liqueurs began as infused or sweetened spirits often tied to monasteries, herbal traditions, and regional ingredients. Over time they expanded into categories like amaro, coffee liqueur, orange liqueur, cream liqueur, and aperitivo, each with its own drinking culture.',
+            'Liqueurs are the small bottles that finish the drink — amaro, triple sec, coffee liqueur. A little goes a long way: they sweeten, deepen and complete a cocktail.',
     learn: 'Liqueurs are especially approachable because they show how spirits connect to dessert, coffee, aperitif, and cocktail traditions.',
+  },
+  {
+    kicker: 'Ready-to-Drink',
+    title: 'Chilled, canned and ready to go',
+    history:
+        'Ready-to-drink means chilled, canned and ready to go — cocktails, seltzers and coolers, no mixing needed. Grab a few for the game, the grill or the lake.',
+  learn: 'Learn more',
   },
 ];
 
@@ -198,8 +205,7 @@ export const categoryPages = {
       { name: 'Patron El Alto', style: 'Rare, polished, premium', note: 'A high-end agave feature from the store\'s curated rare spirits selection.', image: promoImage('patron-el-alto.jpeg') },
       { name: 'Casamigos lineup', style: 'Blanco, reposado, and more', note: 'A recognizable tequila family that covers margaritas through slow sipping.', image: promoImage('casamigos-world-cup.jpeg') },
       { name: 'Margarita central', style: 'Mixers, tequila, and citrus', note: 'Everything you need to make world-class margaritas at home, in one display.', image: promoImage('margarita-display.jpeg') },
-      { name: 'Patron El Alto feature', style: 'Curated rare agave', note: 'A second look at the premium side of the agave shelf.', image: promoImage('patron-el-alto-alt.jpeg') },
-    ],
+     
   },
   vodka: {
     label: 'Vodka',
@@ -272,8 +278,7 @@ export const categoryPages = {
     bottles: [
       { name: 'Chartreuse Green', style: 'Herbal, complex, rare', note: 'A highly allocated French herbal liqueur for collectors and cocktail lovers.', image: promoImage('chartreuse-green.jpeg') },
       { name: 'Stella Rosa Chocolate Hazelnut', style: 'Cream, chocolate, hazelnut', note: 'A dessert-forward cream liqueur that makes the category feel rich and giftable.', image: promoImage('stella-rosa.jpeg') },
-      { name: 'Stella Rosa luxury pour', style: 'Indulgent, after-dinner', note: 'A second look at a cream liqueur built for slow, luxurious sipping.', image: promoImage('stella-rosa-luxury.jpeg') },
-      { name: 'Lot 40 Manhattan bundle', style: 'Rye + Luxardo cherries', note: 'A bundled pick that pairs Canadian rye with premium ingredients for the ultimate Manhattan.', image: promoImage('lot-40-manhattan-bundle.jpeg') },
+     { name: 'Lot 40 Manhattan bundle', style: 'Rye + Luxardo cherries', note: 'A bundled pick that pairs Canadian rye with premium ingredients for the ultimate Manhattan.', image: promoImage('lot-40-manhattan-bundle.jpeg') },
     ],
   },
   'ready-to-drink': {
@@ -286,8 +291,7 @@ export const categoryPages = {
       'Ready-to-drink beverages grew from canned cocktail culture, flavored malt beverages, and spirit-based convenience packaging. Their popularity surged as consumers wanted bar-inspired drinks with less prep and consistent flavor.',
     bottles: [
       { name: 'Canned cocktail lineup', style: 'Margarita, martini, old fashioned', note: 'Four iconic cocktails in ready-to-pour cans, chilled and ready for home or parties.', image: promoImage('rtd-cocktails.jpeg') },
-      { name: 'Margarita station', style: 'Grab-and-go margarita picks', note: 'Premium spirits, mixers, and margarita essentials pulled together in one display.', image: promoImage('margarita-display.jpeg') },
-      { name: 'Busch Light Lime', style: 'Crisp, refreshing, lime', note: 'A cold, easy-drinking summer pick from the beer wall.', image: promoImage('busch-light-lime.jpeg') },
+     { name: 'Busch Light Lime', style: 'Crisp, refreshing, lime', note: 'A cold, easy-drinking summer pick from the beer wall.', image: promoImage('busch-light-lime.jpeg') },
       { name: 'Cooler doors', style: 'Cold and ready to go', note: 'The cold walls keep seltzers, cans, and party packs ready for the fastest stops.', image: '/store-media/cooler-aisle.jpeg' },
     ],
   },
