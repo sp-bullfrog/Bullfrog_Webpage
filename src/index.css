@@ -947,6 +947,12 @@ textarea {
   object-fit: contain;
   background: var(--soft);
 }
+.tour-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 0.6rem;
+}
 
 .story-list {
   padding: 0;
