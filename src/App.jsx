@@ -35,8 +35,7 @@ function normalizeRoute(hash) {
   }
 
   if (path.startsWith('/category/')) {
-    const slug = path.replace('/category/', '');
-    return categoryPages[slug] ? path : '/';
+        return path;
   }
 
   if (path.startsWith('/cocktail/')) {
@@ -222,7 +221,11 @@ function HomePage() {
           </div>
         </div>
       </section>
-
+    <section className="shelf content-block">
+    
+      <SectionHeading eyebrow="Inside the store" title="Take the tour" body="A quick fly-through of the store — the shelves, the cooler and the front counter." />
+      <video className="tour-video" src="/bullfrog-store-tour-edited.mp4" poster="/store-media/storefront-clean-pavement.webp" controls muted autoPlay loop playsInline preload="metadata" />
+    </section>
       <section className="promo-band promo-band-green">
         <div className="shell promo-row">
           {campusHighlights.map((item, index) => (
@@ -409,17 +412,7 @@ function HomePage() {
             </a>
           ))}
         </div>
-        <div className="history-grid">
-          {spiritHistoryCards.map((item) => (
-            <article className="history-card" key={item.title}>
-              <p className="eyebrow">{item.kicker}</p>
-              <h3>{item.title}</h3>
-              <p>{item.history}</p>
-              <p className="history-note">{item.learn}</p>
-            </article>
-          ))}
-        </div>
-      </section>
+       section>
 
       <section className="shell content-block">
         <SectionHeading
@@ -470,7 +463,7 @@ function SelectionPage() {
     <>
       <section className="page-banner shell">
         <SectionHeading
-          eyebrow="Beer / Wine / Spirits"
+                    eyebrow="Spirits"
           title="A tighter, brighter guide to what Bullfrog Wine &amp; Spirits does best."
           body="From quick cold picks to premium bottle browsing, the selection is built for both convenience and discovery."
         />
@@ -486,9 +479,9 @@ function SelectionPage() {
               <a className="catalog-card catalog-link-card" href={`#/category/${item.slug}`} key={item.slug}>
                 <img src={previewImage} alt={item.label} />
                 <div className="catalog-copy">
-                  <p className="eyebrow">Shop the category</p>
+                                    <p className="eyebrow">{item.eyebrow}</p>
                   <h3>{item.label}</h3>
-                  <p>Explore common styles, flavor notes, and helpful bottle cues for this spirit family.</p>
+                  <p>{item.blurb}</p>
                 </div>
               </a>
             );
@@ -521,7 +514,18 @@ function CategoryDetailPage({ slug }) {
   const category = categoryPages[slug];
 
   if (!category) {
-    return <HomePage />;
+        return (
+      <>
+        <section className="shelf content-block">
+        
+         <SectionHeading eyebrow="Not found" title="We couldn't find that category" body="That spirit category isn't on the shelf. Head back to Selection to browse what's here." />
+          <p>
+         
+            <a href="#/selection">Back to Selection</a>
+          </p>
+        </section>
+      </>
+    );
   }
 
   return (
