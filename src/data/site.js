@@ -187,10 +187,11 @@ export const categoryPages = {
     history:
       'Whiskey developed from early grain distillation traditions in Ireland and Scotland, then spread into regional styles shaped by grain choice, barrel aging, and local rules. American whiskey later introduced bourbon and rye as major identities, each with their own mash bills and oak influence.',
     bottles: [
-      { name: 'Michter\'s 10 Year', style: 'Aged, rich, complex', note: 'A single barrel Kentucky straight bourbon at the pinnacle of tradition and patience.', image: promoImage('michters-10-year.jpeg') },
-      { name: 'Eagle Rare 12 Year', style: 'Toffee, honey, toasted oak', note: 'An award-winning bourbon with a long, elegant finish. Exclusive and rare.', image: promoImage('eagle-rare-12.jpeg') },
-      { name: 'Willett Family Estate', style: 'Cask strength, 128.6 proof', note: 'A limited-allocation Kentucky bourbon and a true expression of tradition and heritage.', image: promoImage('willett-family-estate.jpeg') },
-      { name: 'Bourye', style: 'Bourbon-rye blend', note: 'A High West blend of straight whiskeys that shows how two families can share one bottle.', image: promoImage('bourye.jpeg') },
+      { name: '1792 Full Proof', style: 'Kentucky straight bourbon, 125 proof', note: 'A Kentucky straight bourbon whiskey bottled at full proof.', image: promoImage('1792-full-proof-rich.jpg') },
+      { name: 'Woodford Reserve Barrel Strength Rye', style: 'Kentucky straight rye, barrel strength', note: 'Barrel strength rye whiskey from the Woodford Reserve distillery.', image: promoImage('woodford-reserve-barrel-strength-rye-rich.jpg') },
+      { name: 'Old Forester Single Barrel', style: 'Single barrel bourbon, barrel strength', note: 'A single barrel Kentucky straight bourbon whisky, bottled at barrel strength.', image: promoImage('old-forester-single-barrel-rich.jpg') },
+      { name: "Stranahan's Blue Peak", style: 'American single malt, solera finish', note: 'Distilled and aged in Colorado at 5,280 feet.', image: promoImage('stranahans-blue-peak-rich.jpg') },
+      { name: 'Rock Hill Farms', style: 'Single barrel bourbon', note: 'A decanter-style bottle with the gold horse-and-foal design.', image: promoImage('rock-hill-farms-rich.jpg') },
     ],
   },
   tequila: {
@@ -202,10 +203,13 @@ export const categoryPages = {
     history:
       'Tequila grew out of distilled agave traditions in western Mexico, especially Jalisco. Modern tequila became defined by blue agave production and legal standards that protect its place of origin and style categories.',
     bottles: [
-      { name: 'Patron El Alto', style: 'Rare, polished, premium', note: 'A high-end agave feature from the store\'s curated rare spirits selection.', image: promoImage('patron-el-alto.jpeg') },
-      { name: 'Casamigos lineup', style: 'Blanco, reposado, and more', note: 'A recognizable tequila family that covers margaritas through slow sipping.', image: promoImage('casamigos-world-cup.jpeg') },
-      { name: 'Margarita central', style: 'Mixers, tequila, and citrus', note: 'Everything you need to make world-class margaritas at home, in one display.', image: promoImage('margarita-display.jpeg') },
-         ],
+      { name: 'Cincoro Añejo Cristalino', style: 'Añejo cristalino', note: 'An aged añejo tequila, filtered to crystal clarity.', image: promoImage('cincoro-anejo-cristalino-rich.jpg') },
+      { name: 'Marqués de Casa Noble Añejo', style: '100% agave azul', note: 'Añejo tequila made from 100% blue agave.', image: promoImage('casa-noble-anejo-rich.jpg') },
+      { name: 'Tequila NON', style: 'Tequila', note: 'A tequila presented in its black display box.', image: promoImage('tequila-non-rich.jpg') },
+      { name: 'Casa del Sol Reposado', style: 'Reposado, 100% de agave', note: 'Reposado tequila, product of Mexico.', image: promoImage('casa-del-sol-reposado-rich.jpg') },
+      { name: 'El Reformador Añejo', style: 'Añejo, 100% de agave', note: 'Añejo tequila, 750 ml, product of Mexico.', image: promoImage('el-reformador-anejo-rich.jpg') },
+      { name: 'El Reformador Reposado', style: 'Reposado, 100% de agave', note: 'Reposado tequila, 1.75 L, product of Mexico.', image: promoImage('el-reformador-reposado-rich.jpg') },
+    ],
   },
   vodka: {
     label: 'Vodka',
@@ -246,10 +250,12 @@ export const categoryPages = {
     history:
       'Rum developed in the Caribbean from sugarcane byproducts and became deeply tied to trade, colonial economies, and maritime culture. Different islands shaped distinct house styles that still matter today.',
     bottles: [
-      { name: 'White Rum', style: 'Light, clean, cocktail-ready', note: 'A clear rum style built for mojitos, daiquiris, and easy mixing.', image: wikiImage('Bacardi carta blanca bottle.jpg') },
-      { name: 'Dark Rum', style: 'Molasses, caramel, baking spice', note: 'A richer rum style that shows how barrel influence changes sugarcane spirits.', image: wikiImage('Myers Rum Original Dark.jpg') },
-      { name: 'Spiced Rum', style: 'Vanilla, spice, soft sweetness', note: 'A familiar flavor lane for mixed drinks and party-ready cocktails.', image: wikiImage('Captain Morgan Original Spiced Rum.jpg') },
-      { name: 'Aged Rum', style: 'Oak, dried fruit, round finish', note: 'A sipping-oriented style that helps rum feel closer to whiskey in structure.', image: wikiImage('Diplomatico Reserva Exclusiva Rum.jpg') },
+      { name: 'Flor de Caña Gran Reserva No. 7', style: 'Gran reserva, single estate', note: 'An aged rum from a single estate in Nicaragua.', image: promoImage('flor-de-cana-7-rich.jpg') },
+      { name: 'Flor de Caña Oro Reserva No. 4', style: 'Oro reserva, single estate', note: 'A golden rum from a single estate in Nicaragua.', image: promoImage('flor-de-cana-4-rich.jpg') },
+      { name: 'Santa Teresa 1796', style: 'Triple aged solera rum', note: 'Hecho en Venezuela, triple aged in solera.', image: promoImage('santa-teresa-1796-rich.jpg') },
+      { name: 'Malibu Original', style: 'White rum with coconut liqueur', note: 'Caribbean white rum with coconut liqueur.', image: promoImage('malibu-original-rich.jpg') },
+      { name: 'Malibu Pink', style: 'White rum with tropical liqueur', note: 'White rum with guava, pineapple and coconut.', image: promoImage('malibu-pink-rich.jpg') },
+      { name: '477 Distilling Coconut Rum', style: 'Coconut rum liqueur', note: 'Produced and bottled by 477 Distilling in Greeley, Colorado.', image: promoImage('477-coconut-rum-rich.jpg') },
     ],
   },
   'brandy-cognac': {
@@ -261,10 +267,9 @@ export const categoryPages = {
     history:
       'Brandy emerged as wine was distilled for transport and preservation, then developed into a wide family of fruit spirits across Europe. Cognac became the best-known style because of its strict production rules, grape use, and regional aging traditions in France.',
     bottles: [
-      { name: 'VS Cognac', style: 'Fresh grape, oak, spice', note: 'A younger Cognac that still shows structure and warmth.', image: wikiImage("Hennessy VSOP.jpg") },
-      { name: 'VSOP Cognac', style: 'Dried fruit, vanilla, oak', note: 'More aging brings a smoother, richer profile.', image: wikiImage("Hennessy VSOP.jpg") },
-      { name: 'Fruit Brandy', style: 'Pear, apple, orchard aromas', note: 'A different angle on brandy built around fruit character.', image: wikiImage("Hennessy VSOP.jpg") },
-      { name: 'Aged Brandy', style: 'Round, warm, dessert-like', note: 'Often a comfortable bridge for wine drinkers entering spirits.', image: wikiImage("Hennessy VSOP.jpg") },
+      { name: 'Rémy Martin VSOP', style: 'Fine Champagne cognac', note: 'Cognac Fine Champagne, product of France.', image: promoImage('remy-martin-vsop-rich.jpg') },
+      { name: 'Hennessy Very Special', style: 'Very Special cognac', note: 'Produced and bottled in Cognac, France.', image: promoImage('hennessy-vs-rich.jpg') },
+      { name: 'Courvoisier VS', style: 'VS cognac', note: 'Le Cognac de Napoléon, from the house founded in Jarnac in 1828.', image: promoImage('courvoisier-vs-rich.jpg') },
     ],
   },
   liqueurs: {
