@@ -224,7 +224,7 @@ function HomePage() {
     <section className="shelf content-block">
     
       <SectionHeading eyebrow="Inside the store" title="Take the tour" body="A quick fly-through of the store — the shelves, the cooler and the front counter." />
-      <video className="tour-video" src="/bullfrog-store-tour-iphone.mp4" poster="/store-media/storefront-clean-pavement.webp" controls muted autoPlay loop playsInline preload="metadata" />
+      <video className="tour-video" src="/bullfrog-store-tour-iphone.mp4" poster="/store-media/storefront-clean-pavement.webp" controls muted autoPlay loop playsInline preload="auto" />
     </section>
       <section className="promo-band promo-band-green">
         <div className="shell promo-row">
