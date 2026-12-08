@@ -205,7 +205,7 @@ export const categoryPages = {
       { name: 'Patron El Alto', style: 'Rare, polished, premium', note: 'A high-end agave feature from the store\'s curated rare spirits selection.', image: promoImage('patron-el-alto.jpeg') },
       { name: 'Casamigos lineup', style: 'Blanco, reposado, and more', note: 'A recognizable tequila family that covers margaritas through slow sipping.', image: promoImage('casamigos-world-cup.jpeg') },
       { name: 'Margarita central', style: 'Mixers, tequila, and citrus', note: 'Everything you need to make world-class margaritas at home, in one display.', image: promoImage('margarita-display.jpeg') },
-     
+         ],
   },
   vodka: {
     label: 'Vodka',
