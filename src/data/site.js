@@ -111,7 +111,7 @@ export const spiritCategoryTabs = [
   { slug: 'whiskey', label: 'Whiskey', eyebrow: 'Bourbon · Rye · Scotch · Irish', blurb: 'Bourbon, rye, Scotch and Irish — everyday pours to the allocated shelf.' },
   { slug: 'tequila', label: 'Tequila', eyebrow: 'Blanco to añejo', blurb: 'Blanco to añejo, and everything you need for a proper margarita.' },
   { slug: 'vodka', label: 'Vodka', eyebrow: 'Clean & cocktail-ready', blurb: 'Clean, smooth and cocktail-ready — or chilled on its own.' },
-  { slug: 'gin', label: 'Gin', eyebrow: 'London Dry to modern botanical', blurb: 'London Dry to modern botanical — the cocktail shelf's best friend.' },
+  { slug: 'gin', label: 'Gin', eyebrow: 'London Dry to modern botanical', blurb: "London Dry to modern botanical — the cocktail shelf's best friend." },
 { slug: 'rum', label: 'Rum', eyebrow: 'Light & aged', blurb: 'Light and aged, from the Caribbean to your glass.' },
 { slug: 'brandy-cognac', label: 'Brandy & Cognac', eyebrow: 'Cognac & brandy', blurb: 'Cognac and brandy, for slow sipping.' },
 { slug: 'liqueurs', label: 'Liqueurs', eyebrow: 'The finishing bottles', blurb: 'The small bottles that finish the drink.' },
