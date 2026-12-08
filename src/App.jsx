@@ -412,7 +412,7 @@ function HomePage() {
             </a>
           ))}
         </div>
-       section>
+      </section>
 
       <section className="shell content-block">
         <SectionHeading
