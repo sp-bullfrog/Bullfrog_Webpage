@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import SiteFooter from './components/SiteFooter';
 import SiteHeader from './components/SiteHeader';
+import ChristmasHoursPopup from './components/ChristmasHoursPopup';
 import {
   ageGateContent,
   beerWineSpirits,
@@ -859,6 +860,7 @@ function App() {
   return (
     <>
       {!ageConfirmed ? <AgeGate onConfirm={handleAgeConfirm} /> : null}
+      <ChristmasHoursPopup />
       <div className="site-frame">
         <SiteHeader currentRoute={route} theme={theme} onThemeToggle={handleThemeToggle} />
         <main>{renderPage(route)}</main>
