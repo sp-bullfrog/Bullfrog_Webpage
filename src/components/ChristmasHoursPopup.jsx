@@ -1,110 +1,58 @@
 import { useEffect, useState } from 'react';
 
-// New Year hours popup (Dec 30, 2026).
-// Shows AFTER the age-verification gate is dismissed, never on top of it.
-// Auto-expires after Jan 1, 2027 (end of day, America/Denver = Jan 2 07:00 UTC).
-// Reuses the Christmas popup component/pattern; only content/dates changed.
-const EXPIRY_UTC = Date.UTC(2027, 0, 2, 7, 0, 0);
+// New Year hours popup for Bullfrog Wine & Spirits.
+// Shows once per browser session, only AFTER the age gate is gone
+// (never covers it). Auto-expires after Jan 1, 2027.
+// Satinder asked Dec 30, 2026 for a popup with hours 10-8.
+const SHOW_AFTER = new Date('2026-12-30T00:00:00-07:00');
+const EXPIRES_AFTER = new Date('2027-01-02T00:00:00-07:00');
 const STORAGE_KEY = 'bullfrog-new-year-2026-dismissed';
 
 export default function ChristmasHoursPopup() {
-const [visible, setVisible] = useState(false);
+const [open, setOpen] = useState(false);
 
 useEffect(() => {
-if (Date.now() >= EXPIRY_UTC) return undefined;
+const now = new Date();
+if (now < SHOW_AFTER || now >= EXPIRES_AFTER) return;
 try {
-if (sessionStorage.getItem(STORAGE_KEY)) return undefined;
-} catch (e) { /* storage unavailable */ }
-
-let timer = null;
-const maybeShow = () => {
-if (sessionStorage.getItem('bullfrog-age-verified') === 'true') {
-timer = setTimeout(() => setVisible(true), 600);
-return true;
+if (sessionStorage.getItem(STORAGE_KEY)) return;
+} catch (e) {}
+let tries = 0;
+const timer = setInterval(() => {
+tries += 1;
+const gate = document.querySelector('.age-gate');
+if (!gate) {
+clearInterval(timer);
+setOpen(true);
+} else if (tries > 600) {
+clearInterval(timer);
 }
-return false;
-};
-if (!maybeShow()) {
-const iv = setInterval(() => {
-if (maybeShow()) clearInterval(iv);
 }, 500);
-return () => { clearInterval(iv); if (timer) clearTimeout(timer); };
-}
-return () => { if (timer) clearTimeout(timer); };
+return () => clearInterval(timer);
 }, []);
 
-if (!visible) return null;
+if (!open) return null;
 
-const dismiss = () => {
-setVisible(false);
-try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) { /* ignore */ }
+const close = () => {
+setOpen(false);
+try {
+sessionStorage.setItem(STORAGE_KEY, '1');
+} catch (e) {}
 };
 
 return (
-<div
-role="dialog"
-aria-modal="true"
-aria-label="Happy New Year from Bullfrog Wine and Spirits. Open New Year's Eve 10 AM to 8 PM, New Year's Day 10 AM to 8 PM. 1820 N College Ave, Fort Collins."
-style={{
-position: 'fixed', inset: 0, zIndex: 9998,
-display: 'flex', alignItems: 'center', justifyContent: 'center',
-background: 'rgba(0, 0, 0, 0.55)', padding: '20px',
-}}
-onClick={dismiss}
->
-<div
-style={{
-position: 'relative', maxWidth: '420px', width: '100%',
-background: '#0f3d1e', color: '#fdf6e3',
-border: '3px solid #c9a227', borderRadius: '16px',
-padding: '36px 28px 28px', textAlign: 'center',
-boxShadow: '0 20px 60px rgba(0,0,0,0.5)',
-fontFamily: 'Georgia, serif',
-}}
-onClick={(e) => e.stopPropagation()}
->
-<button
-type="button"
-aria-label="Close"
-onClick={dismiss}
-style={{
-position: 'absolute', top: '10px', right: '14px',
-background: 'transparent', border: 'none',
-color: '#c9a227', fontSize: '26px', lineHeight: 1,
-cursor: 'pointer', padding: '4px',
-}}
->
-{'\u00d7'}
-</button>
-<div style={{ fontSize: '40px', lineHeight: 1.1 }} aria-hidden="true">
-{'\u{1f389}\u{1f438}'}
-</div>
-<h2 style={{ margin: '12px 0 6px', fontSize: '28px', color: '#c9a227' }}>
-Happy New Year
-</h2>
-<p style={{ margin: '0 0 16px', fontSize: '16px' }}>
-from Bullfrog Wine &amp; Spirits
-</p>
-<p style={{ margin: '0 0 6px', fontSize: '20px', fontWeight: 'bold' }}>
-Open {'New Year\u2019s Eve 10 AM\u20138 PM'}
-</p>
-<p style={{ margin: '0 0 6px', fontSize: '20px', fontWeight: 'bold' }}>
-Open {'New Year\u2019s Day 10 AM\u20138 PM'}
-</p>
-<p style={{ margin: '0 0 20px', fontSize: '15px' }}>
-1820 N College Ave, Fort Collins
-</p>
-<button
-type="button"
-onClick={dismiss}
-style={{
-background: '#c9a227', color: '#0f3d1e', border: 'none',
-borderRadius: '8px', padding: '10px 28px',
-fontSize: '16px', fontWeight: 'bold', cursor: 'pointer',
-}}
->
-Happy New Year!
-</button>
+<div className="holiday-popup-backdrop" onClick={close} role="presentation" style={{ position: 'fixed', inset: 0, background: 'rgba(4, 26, 14, 0.72)', zIndex: 9000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
+<div className="holiday-popup-card" role="dialog" aria-modal="true" aria-label="Happy New Year from Bullfrog Wine and Spirits. Open New Year's Eve 10 AM to 8 PM, New Year's Day 10 AM to 8 PM. 1820 N College Ave, Fort Collins." onClick={(e) => e.stopPropagation()} style={{ position: 'relative', background: 'linear-gradient(160deg, #0b3d20 0%, #062915 100%)', border: '2px solid #c9a227', borderRadius: '18px', maxWidth: '440px', width: '100%', padding: '38px 30px 30px', textAlign: 'center', color: '#f7f3e3', boxShadow: '0 24px 60px rgba(0,0,0,0.55)', fontFamily: "'Playfair Display', Georgia, serif" }}>
+<button type="button" aria-label="Close" onClick={close} style={{ position: 'absolute', top: '10px', right: '14px', background: 'transparent', border: 'none', color: '#c9a227', fontSize: '26px', lineHeight: 1, cursor: 'pointer', padding: '6px' }}>{'\u00d7'}</button>
+<div aria-hidden="true" style={{ fontSize: '34px', letterSpacing: '8px', marginBottom: '10px' }}>{'\u{1f389}\u{1f438}\u2728'}</div>
+<div style={{ fontSize: '15px', letterSpacing: '3px', textTransform: 'uppercase', color: '#c9a227', marginBottom: '8px' }}>Happy New Year from</div>
+<div style={{ fontSize: '30px', fontWeight: 700, lineHeight: 1.2, marginBottom: '14px' }}>Bullfrog Wine &amp; Spirits</div>
+<div style={{ fontSize: '19px', lineHeight: 1.5, marginBottom: '4px' }}>Open {'New Year\u2019s Eve'}</div>
+<div style={{ fontSize: '30px', fontWeight: 700, color: '#c9a227', lineHeight: 1.2, marginBottom: '10px' }}>{'10 AM \u2013 8 PM'}</div>
+<div style={{ fontSize: '19px', lineHeight: 1.5, marginBottom: '4px' }}>Open {'New Year\u2019s Day'}</div>
+<div style={{ fontSize: '30px', fontWeight: 700, color: '#c9a227', lineHeight: 1.2, marginBottom: '14px' }}>{'10 AM \u2013 8 PM'}</div>
+<div style={{ fontSize: '16px', opacity: 0.9, marginBottom: '22px' }}>1820 N College Ave, Fort Collins</div>
+<button type="button" onClick={close} style={{ background: '#c9a227', color: '#062915', border: 'none', borderRadius: '999px', padding: '12px 34px', fontSize: '16px', fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>Happy New Year!</button>
 </div>
 </div>
 );
